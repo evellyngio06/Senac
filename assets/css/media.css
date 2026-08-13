@@ -1,0 +1,46 @@
+/* Arquivo responsável por deixar o site responsivo */
+
+@media (max-width: 1025){
+
+    h2,
+    h3,
+    h4{
+        font-size: 100%;
+    }
+
+    main{
+        #sobre{
+            
+            height: 100%;
+            
+            .container{
+                figure,
+                .textoSobre{
+                    width: 100%;
+
+                    img,
+                    figcaption{
+                        width: 400px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* RESPONSIVO PARA TABLETS */
+
+@media (max-width: 769px){
+
+    main{
+        #sobre{
+            height: 100%;
+
+            .container{
+                flex-direction: column-reverse;
+                font-size: 16px;
+                margin: 10px 10px;
+            }
+        }
+    }
+}
